@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Your Name | Video Editor Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * {margin: 0; padding: 0; box-sizing: border-box;}
+    body {font-family: 'Montserrat', sans-serif; background: #0d0d0d; color: #fff;}
+    header {height: 100vh; background: url('hero-bg.jpg') center/cover no-repeat; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center;}
+    header h1 {font-size: 3rem; font-weight: 700;}
+    header p {font-size: 1.2rem; color: #ccc; margin-top: 10px;}
+    header a {margin-top: 20px; padding: 10px 20px; background: #00ff88; color: #000; font-weight: bold; text-decoration: none; border-radius: 5px;}
+    nav {position: fixed; top: 0; width: 100%; background: rgba(0,0,0,0.8); padding: 10px 0; text-align: center; z-index: 100;}
+    nav a {color: #fff; margin: 0 15px; text-decoration: none;}
+    section {padding: 60px 20px; max-width: 1200px; margin: auto;}
+    h2 {text-align: center; font-size: 2rem; margin-bottom: 20px;}
+    .portfolio {display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px;}
+    .portfolio video, .portfolio img {width: 100%; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.5);}
+    .about {display: flex; flex-wrap: wrap; align-items: center; gap: 20px;}
+    .about img {width: 200px; border-radius: 100%; border: 3px solid #00ff88;}
+    .skills {display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; margin-top: 20px;}
+    .skill {background: #1a1a1a; padding: 10px 15px; border-radius: 5px; color: #00ff88; font-weight: bold;}
+    .contact form {display: flex; flex-direction: column; gap: 10px; max-width: 500px; margin: auto;}
+    .contact input, .contact textarea {padding: 10px; border: none; border-radius: 5px;}
+    .contact button {padding: 10px; background: #00ff88; border: none; cursor: pointer; font-weight: bold;}
+    footer {text-align: center; padding: 20px; font-size: 0.9rem; color: #777; background: #111;}
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="#portfolio">Portfolio</a>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<header>
+  <h1>Your Name</h1>
+  <p>Creative Video Editor & Motion Graphics Artist</p>
+  <a href="#portfolio">View My Work</a>
+</header>
+
+<section id="portfolio">
+  <h2>Portfolio</h2>
+  <div class="portfolio">
+    <video controls poster="thumbnail1.jpg">
+      <source src="video1.mp4" type="video/mp4">
+    </video>
+    <video controls poster="thumbnail2.jpg">
+      <source src="video2.mp4" type="video/mp4">
+    </video>
+    <video controls poster="thumbnail3.jpg">
+      <source src="video3.mp4" type="video/mp4">
+    </video>
+  </div>
+</section>
+
+<section id="about" class="about">
+  <img src="profile.jpg" alt="Your Photo">
+  <div>
+    <h2>About Me</h2>
+    <p>I’m a passionate video editor with experience in Adobe Premiere Pro, After Effects, and DaVinci Resolve. I specialize in creating cinematic storytelling, dynamic commercials, and engaging social media content.</p>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills">
+    <div class="skill">Premiere Pro</div>
+    <div class="skill">After Effects</div>
+    <div class="skill">DaVinci Resolve</div>
+    <div class="skill">Final Cut Pro</div>
+    <div class="skill">Color Grading</div>
+    <div class="skill">Motion Graphics</div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contact Me</h2>
+  <form action="https://formspree.io/f/yourformid" method="POST">
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="_replyto" placeholder="Your Email" required>
+    <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<footer>
+  &copy; 2025 Your Name — All Rights Reserved
+</footer>
+
+</body>
+</html>
